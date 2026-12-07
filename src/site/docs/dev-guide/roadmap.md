@@ -44,12 +44,12 @@
 | 构建脚本 | 从 `data/profile/` 生成服务条目，避免手工维护 |
 | 静态清单互补 | `services.ts` 保留为静态清单，与自动生成互补 |
 
-## 阶段 5：部署（已完成 v0.1.0）
+## 阶段 5：部署（站点已下线，2026-12-07）
 
 | 任务 | 说明 |
 |------|------|
-| 部署工作流 | `deploy-site.yml`：`site/*` tag → Vite build → OSS（qtbusiness-site 桶）→ CDN（business.quanttide.com），HTTPS 泛域名证书 |
-| 基础设施 | OSS 桶 qtbusiness-site（静态托管）、CDN 域名、DNS CNAME 已配置；组织级 ALIYUN secrets 供 Actions 使用 |
+| 部署工作流 | 已删除。原为 `site/*` tag → Vite build → OSS 桶 `qtbusiness-site` → CDN `business.quanttide.com` |
+| 基础设施 | OSS 桶、CDN 域名、DNS CNAME 均已删除。重新上线需按站点规范重新建桶、域名与流水线 |
 
 ## 验收与发布
 

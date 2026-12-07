@@ -1,5 +1,12 @@
 # Changelog
 
+## [Unreleased]
+
+### 移除
+
+- 删除 `deploy-site.yml`：站点下线（CDN 域名 `business.quanttide.com`、DNS CNAME、OSS 桶 `qtbusiness-site` 一并移除），流水线若保留会在下次 `site/*` tag 把桶建回来并刷新已删域名
+- 路线图阶段 5 改记为已下线；重新上线需按站点规范重建桶、域名与流水线
+
 ## [0.0.1] - 2026-08-20
 
 ### 新增
